@@ -1,6 +1,6 @@
 [package]
 name = "ternary-science"
-version = "0.1.0"
+version = "0.1.2"
 edition = "2021"
 description = "Negative Space Intelligence — Experimental Evidence from GPU Benchmarks and Proofs"
 license = "MIT"
