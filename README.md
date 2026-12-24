@@ -168,7 +168,7 @@ This repo is part of the **SuperInstance** flagship ecosystem — agent-first co
 | **crates.io** | `fluxvm` | `cargo add fluxvm` |
 | **crates.io** | `ternary-science` | `cargo add ternary-science` |
 | **crates.io** | `categorical-agents` | `cargo add categorical-agents` |
-| **npm** | `flux-js` | `npm install flux-js` *(coming soon)* |
+| **npm** | `flux-js` | not yet published |
 
 ### Philosophy & Architecture
 

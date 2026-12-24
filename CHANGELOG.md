@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.2]
+
+### Fixed
+- The README on crates.io (0.1.1) showed functions that do not exist; this release carries the corrected example.
+
 ## [0.1.0] - 2025-01-01
 
 ### Added
