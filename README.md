@@ -13,22 +13,22 @@ or in Cargo.toml:
 
 ```toml
 [dependencies]
-ternary-science = "0.1.3"
+ternary-science = "0.1.4"
 ```
 
-Latest release: **0.1.3** — [docs.rs](https://docs.rs/ternary-science) · [source](https://github.com/SuperInstance/ternary-science) · [CHANGELOG](CHANGELOG.md)
+Latest release: **0.1.4** — [docs.rs](https://docs.rs/ternary-science) · [source](https://github.com/SuperInstance/ternary-science) · [CHANGELOG](CHANGELOG.md)
 
 ## Version history
 
 | Version | Released | What changed |
 |---|---|---|
-| 0.1.3 | 2026-12-25 | Released 2026-12-25. |
+| 0.1.4 | 2026-12-25 | Released 2026-12-25. |
+| 0.1.3 | 2026-12-25 | README: install instructions, the latest version, and a version history. |
 | 0.1.2 | 2026-12-25 | The README on crates.io (0.1.1) showed functions that do not exist; this release carries the corrected example. |
 | 0.1.1 | 2026-07-12 | Released 2026-07-12. |
 | 0.1.0 | 2026-06-04 | Ternary logic core (balanced ternary: -1, 0, +1) Scientific laws for Negative Space Intelligence |
 
 
-**Ternary Science** is not another algorithm library — it is the **documented experimental evidence** backing the Negative Space Intelligence theory. It collects five proved conservation laws, five universal strategy species identified from 2400-game GPU runs, RTX 4050 hardware benchmarks, scaling studies from 24 to 24000 games, cross-language validation results (Python/Rust/C/WASM), and bare-metal ARM NEON measurements.
 
 ## Quick Start
 
